@@ -1,0 +1,182 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+<title>Contact Us | STEPUP SHOES</title>
+<meta
+name="description"
+content="Submit a footwear enquiry to STEPUP SHOES and continue seamlessly in our official business WhatsApp chat."
+/>
+<link rel="icon" type="image/svg+xml" href="../assets/icons/favicon.svg" />
+<link rel="preconnect" href="https://fonts.googleapis.com" />
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+<link
+href="https://fonts.googleapis.com/css2?family=Outfit:wght@500;600;700;800&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap"
+rel="stylesheet"
+/>
+<link
+rel="stylesheet"
+href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css"
+/>
+<link rel="stylesheet" href="../css/style.css" />
+<link rel="stylesheet" href="../css/navbar.css" />
+<link rel="stylesheet" href="../css/footer.css" />
+<link rel="stylesheet" href="../css/forms.css" />
+<link rel="stylesheet" href="../css/responsive.css" />
+</head>
+<body data-base-path=".." data-page="contact">
+<div id="navbar-placeholder"></div>
+<main>
+<section class="page-hero">
+<div class="container page-hero-content">
+<div class="breadcrumb">
+<a href="../index.html">Home</a>
+<i class="fa-solid fa-chevron-right" style="font-size: 0.7rem;"></i>
+<span>Contact Us</span>
+</div>
+<h1>Connect With STEPUP SHOES</h1>
+<p>
+Have a question about sizing, custom orders, or category availability? Fill out your enquiry and review your prepared message in WhatsApp.
+</p>
+</div>
+</section>
+<section class="section section-surface">
+<div class="container contact-grid">
+<aside class="contact-info-panel">
+<div>
+<span class="eyebrow">Direct Concierge</span>
+<h2>WhatsApp Click-to-Chat Enquiry</h2>
+<p style="color: var(--text-inverse-muted); margin-top: 10px; font-size: 0.94rem;">
+When you submit the enquiry form, your details and registered mobile number are formatted into a clean WhatsApp message addressed to our business desk—ready for you to review and press Send.
+</p>
+</div>
+<div class="contact-info-item">
+<div class="contact-info-icon"><i class="fa-brands fa-whatsapp"></i></div>
+<div>
+<strong>Business WhatsApp &amp; Phone Desk</strong>
+<a href="tel:+918760114592" id="configured-whatsapp-display" style="color: var(--text-inverse-muted);">+918760114592</a>
+</div>
+</div>
+<div class="contact-info-item">
+<div class="contact-info-icon"><i class="fa-solid fa-envelope"></i></div>
+<div>
+<strong>Email Support</strong>
+<a href="mailto:jabakingson17@gmail.com" style="color: var(--text-inverse-muted); word-break: break-word;">jabakingson17@gmail.com</a>
+</div>
+</div>
+<div class="contact-info-item">
+<div class="contact-info-icon"><i class="fa-solid fa-clock"></i></div>
+<div>
+<strong>Showroom &amp; Desk Hours</strong>
+<span>Monday &ndash; Saturday, 9:30 AM &ndash; 8:00 PM</span>
+</div>
+</div>
+<div class="contact-info-item">
+<div class="contact-info-icon"><i class="fa-solid fa-location-dot"></i></div>
+<div>
+<strong>Flagship Studio</strong>
+<span>42 Stride Avenue, Footwear Design District, Mumbai 400001</span>
+</div>
+</div>
+</aside>
+<div class="contact-form-panel">
+<div class="auth-card-header">
+<h2>Send a Footwear Enquiry</h2>
+<p>All fields are required before preparing your WhatsApp enquiry chat.</p>
+</div>
+<form id="contact-enquiry-form" class="form-stack" novalidate>
+<div class="form-row-2">
+<div class="form-group">
+<label for="contact-name" class="form-label">
+Full Name <span class="req">*</span>
+</label>
+<input
+type="text"
+id="contact-name"
+class="form-control"
+placeholder="e.g. Aarav Mehta"
+required
+/>
+<span class="field-error" id="err-contact-name"></span>
+</div>
+<div class="form-group">
+<label for="contact-mobile" class="form-label">
+Registered Mobile Number <span class="req">*</span>
+</label>
+<input
+type="tel"
+id="contact-mobile"
+class="form-control"
+placeholder="e.g. 9820112233"
+required
+/>
+<span class="field-error" id="err-contact-mobile"></span>
+</div>
+</div>
+<div class="form-row-2">
+<div class="form-group">
+<label for="contact-email" class="form-label">
+Email Address <span class="req">*</span>
+</label>
+<input
+type="email"
+id="contact-email"
+class="form-control"
+placeholder="you@example.com"
+required
+/>
+<span class="field-error" id="err-contact-email"></span>
+</div>
+<div class="form-group">
+<label for="contact-category" class="form-label">
+Shoe Category / Question or Problem <span class="req">*</span>
+</label>
+<select id="contact-category" class="form-control" required>
+<option value="">-- Select Shoe Category or Issue --</option>
+</select>
+<span class="field-error" id="err-contact-category"></span>
+</div>
+</div>
+<div class="form-group">
+<label for="contact-enquiry" class="form-label">
+Enquiry, Problem Details or Questions <span class="req">*</span>
+</label>
+<textarea
+                  id="contact-enquiry"
+                  class="form-control"
+                  placeholder="Share shoe model, UK/EU size, order problem details, or any questions..."
+                  required
+                ></textarea>
+<span class="field-error" id="err-contact-enquiry"></span>
+</div>
+<button type="submit" class="btn btn-primary" style="width: 100%;">
+<i class="fa-brands fa-whatsapp"></i> Submit Enquiry &amp; Open WhatsApp
+</button>
+</form>
+<div id="whatsapp-preview-card" class="whatsapp-preview-card">
+<h4>
+<i class="fa-brands fa-whatsapp"></i> Prepared WhatsApp Enquiry Message
+</h4>
+<pre id="whatsapp-preview-text"></pre>
+<a
+id="whatsapp-direct-link"
+href="#"
+target="_blank"
+rel="noopener noreferrer"
+class="btn btn-primary btn-sm"
+>
+Open WhatsApp Chat <i class="fa-solid fa-arrow-up-right-from-square"></i>
+</a>
+</div>
+</div>
+</div>
+</section>
+</main>
+<div id="footer-placeholder"></div>
+<script src="../js/config.js"></script>
+<script src="../js/main.js"></script>
+<script src="../js/navbar.js"></script>
+<script src="../js/contact.js"></script>
+</body>
+</html>

@@ -1,0 +1,120 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+<title>Admin Login | STEPUP SHOES</title>
+<meta
+name="description"
+content="STEPUP SHOES demo administrator login for frontend dashboard preview."
+/>
+<link rel="icon" type="image/svg+xml" href="../assets/icons/favicon.svg" />
+<link rel="preconnect" href="https://fonts.googleapis.com" />
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+<link
+href="https://fonts.googleapis.com/css2?family=Outfit:wght@500;600;700;800&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap"
+rel="stylesheet"
+/>
+<link
+rel="stylesheet"
+href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css"
+/>
+<link rel="stylesheet" href="../css/style.css" />
+<link rel="stylesheet" href="../css/navbar.css" />
+<link rel="stylesheet" href="../css/footer.css" />
+<link rel="stylesheet" href="../css/forms.css" />
+<link rel="stylesheet" href="../css/responsive.css" />
+</head>
+<body data-base-path=".." data-page="admin" data-auth-page="true">
+<div id="navbar-placeholder"></div>
+<main class="auth-section">
+<div class="container">
+<div class="auth-wrapper">
+<aside class="auth-aside">
+<div>
+<span class="eyebrow">Store Management Demo</span>
+<h2>STEPUP Admin Portal</h2>
+<p>
+Access the demonstration dashboard to view product totals, add sample footwear items, and manage visitor enquiries stored in localStorage.
+</p>
+<ul class="auth-aside-list">
+<li><i class="fa-solid fa-box"></i> Add &amp; inspect shoe catalog items</li>
+<li><i class="fa-solid fa-inbox"></i> Review &amp; update enquiry statuses</li>
+<li><i class="fa-solid fa-rotate"></i> Instant sync with Products page</li>
+</ul>
+</div>
+<div class="demo-credentials-box">
+<strong>Demo Admin Credentials (Testing Only):</strong>
+<div style="margin-top: 8px; line-height: 1.7;">
+Username: <code>admin</code><br />
+Password: <code>stepup@2026</code>
+</div>
+<p style="margin-top: 8px; font-size: 0.78rem; color: var(--text-inverse-muted);">
+Configurable inside <code>js/config.js</code>. Never use real production passwords here.
+</p>
+</div>
+</aside>
+<div class="auth-card">
+<div class="auth-card-header">
+<h1>Admin Login</h1>
+<p>Sign in with demo administrator credentials to open the dashboard.</p>
+</div>
+<div class="demo-notice" style="margin-bottom: 20px;">
+<i class="fa-solid fa-shield-halved"></i>
+<span>
+<strong>Important Security Note:</strong> This is a static frontend demo using <code>localStorage</code>. Real admin authentication requires a secure backend server, encrypted sessions, and role-based access control.
+</span>
+</div>
+<form id="admin-login-form" class="form-stack" novalidate>
+<div class="form-group">
+<label for="admin-username" class="form-label">
+Admin Username <span class="req">*</span>
+</label>
+<div class="input-icon-wrap">
+<i class="fa-solid fa-user-shield"></i>
+<input
+type="text"
+id="admin-username"
+class="form-control"
+placeholder="Enter admin username (demo: admin)"
+required
+/>
+</div>
+<span class="field-error" id="err-admin-username"></span>
+</div>
+<div class="form-group">
+<label for="admin-password" class="form-label">
+Admin Password <span class="req">*</span>
+</label>
+<div class="input-icon-wrap">
+<i class="fa-solid fa-key"></i>
+<input
+type="password"
+id="admin-password"
+class="form-control"
+placeholder="Enter demo password (stepup@2026)"
+required
+/>
+</div>
+<span class="field-error" id="err-admin-password"></span>
+</div>
+<div id="admin-login-feedback" class="form-feedback"></div>
+<button type="submit" class="btn btn-primary" style="width: 100%;">
+<i class="fa-solid fa-lock-open"></i> Login to Admin Dashboard
+</button>
+</form>
+<div class="auth-footer-switch">
+Looking for customer login?
+<a href="user-login.html" class="inline-link">Go to User Login</a>
+</div>
+</div>
+</div>
+</div>
+</main>
+<div id="footer-placeholder"></div>
+<script src="../js/config.js"></script>
+<script src="../js/main.js"></script>
+<script src="../js/navbar.js"></script>
+<script src="../js/auth.js"></script>
+</body>
+</html>

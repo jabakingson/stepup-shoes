@@ -1,0 +1,287 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+<title>Admin Dashboard | STEPUP SHOES</title>
+<meta
+name="description"
+content="STEPUP SHOES frontend demo admin dashboard to manage products and enquiries in localStorage."
+/>
+<link rel="icon" type="image/svg+xml" href="../assets/icons/favicon.svg" />
+<link rel="preconnect" href="https://fonts.googleapis.com" />
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+<link
+href="https://fonts.googleapis.com/css2?family=Outfit:wght@500;600;700;800&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap"
+rel="stylesheet"
+/>
+<link
+rel="stylesheet"
+href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css"
+/>
+<link rel="stylesheet" href="../css/style.css" />
+<link rel="stylesheet" href="../css/navbar.css" />
+<link rel="stylesheet" href="../css/footer.css" />
+<link rel="stylesheet" href="../css/forms.css" />
+<link rel="stylesheet" href="../css/dashboard.css" />
+<link rel="stylesheet" href="../css/responsive.css" />
+</head>
+<body data-base-path=".." data-page="admin">
+<div id="navbar-placeholder"></div>
+<main class="dashboard-shell" id="admin-dashboard-root">
+<div class="container">
+<div class="dashboard-topbar">
+<div>
+<span class="eyebrow">Store Control Center</span>
+<h1>Admin Dashboard</h1>
+<p id="admin-greeting">Signed in to STEPUP SHOES Demo Admin</p>
+</div>
+<div class="dashboard-topbar-actions">
+<a href="products.html" class="btn btn-outline-dark btn-sm">
+<i class="fa-solid fa-eye"></i> Preview Products
+</a>
+<button type="button" id="admin-logout-btn" class="btn btn-dark btn-sm">
+<i class="fa-solid fa-right-from-bracket"></i> Logout
+</button>
+</div>
+</div>
+<div class="demo-notice">
+<i class="fa-solid fa-circle-info"></i>
+<span>
+<strong>Frontend Demo Mode:</strong> Products and enquiries shown here are stored in browser <code>localStorage</code> on this device only. Real admin authentication and persistent store inventory require a secure backend API and database.
+</span>
+</div>
+<section class="kpi-grid" aria-label="Dashboard Summary Metrics">
+<div class="kpi-card">
+<div>
+<span>Total Products</span>
+<strong id="kpi-total-products">0</strong>
+</div>
+<div class="kpi-icon"><i class="fa-solid fa-shoe-prints"></i></div>
+</div>
+<div class="kpi-card">
+<div>
+<span>Total Enquiries</span>
+<strong id="kpi-total-enquiries">0</strong>
+</div>
+<div class="kpi-icon"><i class="fa-solid fa-envelope-open-text"></i></div>
+</div>
+<div class="kpi-card">
+<div>
+<span>Total Orders</span>
+<strong id="kpi-total-orders">0</strong>
+</div>
+<div class="kpi-icon"><i class="fa-solid fa-bag-shopping"></i></div>
+</div>
+<div class="kpi-card">
+<div>
+<span>Demo Users</span>
+<strong id="kpi-total-users">0</strong>
+</div>
+<div class="kpi-icon"><i class="fa-solid fa-users"></i></div>
+</div>
+</section>
+<div class="dashboard-tabs" role="tablist">
+<button
+type="button"
+class="dashboard-tab-btn active"
+data-tab="panel-view-products"
+>
+<i class="fa-solid fa-boxes-stacked"></i> View Products
+</button>
+<button
+type="button"
+class="dashboard-tab-btn"
+data-tab="panel-add-product"
+>
+<i class="fa-solid fa-plus"></i> Add Product
+</button>
+<button
+type="button"
+class="dashboard-tab-btn"
+data-tab="panel-manage-orders"
+>
+<i class="fa-solid fa-bag-shopping"></i> Manage Orders
+</button>
+<button
+type="button"
+class="dashboard-tab-btn"
+data-tab="panel-manage-enquiries"
+>
+<i class="fa-solid fa-comments"></i> Manage Enquiries
+</button>
+</div>
+<section class="dashboard-panel active" id="panel-view-products">
+<div class="panel-header">
+<div>
+<h2>Footwear Product Inventory</h2>
+<p style="font-size: 0.88rem; color: var(--text-secondary);">
+Changes sync live with the public Products page in this browser.
+</p>
+</div>
+<button type="button" id="reset-demo-products-btn" class="btn btn-outline-dark btn-sm">
+<i class="fa-solid fa-rotate-left"></i> Reset Demo Catalog
+</button>
+</div>
+<div class="table-responsive">
+<table class="admin-table">
+<thead>
+<tr>
+<th>Image</th>
+<th>Product Name</th>
+<th>Category</th>
+<th>Price</th>
+<th>Placement</th>
+<th>Actions</th>
+</tr>
+</thead>
+<tbody id="admin-products-tbody"></tbody>
+</table>
+</div>
+</section>
+<section class="dashboard-panel" id="panel-add-product">
+<div class="panel-header">
+<div>
+<h2>Add New Shoe Product</h2>
+<p style="font-size: 0.88rem; color: var(--text-secondary);">
+Add a new shoe style to localStorage and preview it on the Products page.
+</p>
+</div>
+</div>
+<form id="admin-add-product-form" class="form-stack" style="max-width: 760px;">
+<div class="form-row-2">
+<div class="form-group">
+<label for="prod-name" class="form-label">Shoe Name <span class="req">*</span></label>
+<input
+type="text"
+id="prod-name"
+class="form-control"
+placeholder="e.g. Velocity Carbon X2"
+required
+/>
+</div>
+<div class="form-group">
+<label for="prod-category" class="form-label">Category <span class="req">*</span></label>
+<select id="prod-category" class="form-control" required></select>
+</div>
+</div>
+<div class="form-row-2">
+<div class="form-group">
+<label for="prod-price" class="form-label">Price (INR ₹) <span class="req">*</span></label>
+<input
+type="number"
+id="prod-price"
+class="form-control"
+placeholder="2999"
+min="1"
+step="1"
+required
+/>
+</div>
+<div class="form-group">
+<label for="prod-image" class="form-label">Product Image Asset</label>
+<select id="prod-image" class="form-control">
+<option value="sports-shoes.jpg">Sports Shoes (sports-shoes.jpg)</option>
+<option value="running-shoes.jpg">Running Shoes (running-shoes.jpg)</option>
+<option value="training-shoes.jpg">Training Shoes (training-shoes.jpg)</option>
+<option value="casual-shoes.jpg">Casual Shoes (casual-shoes.jpg)</option>
+<option value="sneakers.jpg">Sneakers (sneakers.jpg)</option>
+<option value="walking-shoes.jpg">Walking Shoes (walking-shoes.jpg)</option>
+<option value="formal-shoes.jpg">Formal Shoes (formal-shoes.jpg)</option>
+<option value="leather-shoes.jpg">Leather Shoes (leather-shoes.jpg)</option>
+<option value="party-wear-shoes.jpg">Party Wear Shoes (party-wear-shoes.jpg)</option>
+</select>
+</div>
+</div>
+<div class="form-row-2">
+<div class="form-group">
+<label for="prod-badge" class="form-label">Tag / Badge</label>
+<input
+type="text"
+id="prod-badge"
+class="form-control"
+placeholder="e.g. New Arrival"
+/>
+</div>
+<div class="form-group" style="justify-content: flex-end;">
+<label style="display: flex; align-items: center; gap: 10px; cursor: pointer; padding: 11px 0;">
+<input type="checkbox" id="prod-featured" style="width: 18px; height: 18px; accent-color: var(--accent);" />
+<span class="form-label">Feature on Home Page</span>
+</label>
+</div>
+</div>
+<div class="form-group">
+<label for="prod-desc" class="form-label">Short Description <span class="req">*</span></label>
+<textarea
+                id="prod-desc"
+                class="form-control"
+                placeholder="Describe materials, cushioning, and ideal wear occasion..."
+                required
+              ></textarea>
+</div>
+<div>
+<button type="submit" class="btn btn-primary">
+<i class="fa-solid fa-plus"></i> Save Product to Demo Catalog
+</button>
+</div>
+</form>
+</section>
+<section class="dashboard-panel" id="panel-manage-orders">
+<div class="panel-header">
+<div>
+<h2>Demo Shoe Orders</h2>
+<p style="font-size: 0.88rem; color: var(--text-secondary);">
+Orders placed via the Order button on shoe cards and detail modals.
+</p>
+</div>
+</div>
+<div class="table-responsive">
+<table class="admin-table">
+<thead>
+<tr>
+<th>Order ID</th>
+<th>Customer</th>
+<th>Shoe &amp; Size</th>
+<th>Total</th>
+<th>Status</th>
+<th>Actions</th>
+</tr>
+</thead>
+<tbody id="admin-orders-tbody"></tbody>
+</table>
+</div>
+</section>
+<section class="dashboard-panel" id="panel-manage-enquiries">
+<div class="panel-header">
+<div>
+<h2>Customer Enquiries</h2>
+<p style="font-size: 0.88rem; color: var(--text-secondary);">
+Includes demo enquiries and any submissions made via the Contact Us page.
+</p>
+</div>
+</div>
+<div class="table-responsive">
+<table class="admin-table">
+<thead>
+<tr>
+<th>Visitor</th>
+<th>Mobile</th>
+<th>Category</th>
+<th>Enquiry Message</th>
+<th>Status</th>
+<th>Actions</th>
+</tr>
+</thead>
+<tbody id="admin-enquiries-tbody"></tbody>
+</table>
+</div>
+</section>
+</div>
+</main>
+<div id="footer-placeholder"></div>
+<script src="../js/config.js"></script>
+<script src="../js/main.js"></script>
+<script src="../js/navbar.js"></script>
+<script src="../js/admin.js"></script>
+</body>
+</html>

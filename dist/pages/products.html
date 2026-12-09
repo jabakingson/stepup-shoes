@@ -1,0 +1,152 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+<title>Products &amp; Collections | STEPUP SHOES</title>
+<meta
+name="description"
+content="Explore all 9 STEPUP SHOES product categories across Sports & Performance, Everyday Wear, and Formal & Occasion footwear."
+/>
+<link rel="icon" type="image/svg+xml" href="../assets/icons/favicon.svg" />
+<link rel="preconnect" href="https://fonts.googleapis.com" />
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+<link
+href="https://fonts.googleapis.com/css2?family=Outfit:wght@500;600;700;800&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap"
+rel="stylesheet"
+/>
+<link
+rel="stylesheet"
+href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css"
+/>
+<link rel="stylesheet" href="../css/style.css" />
+<link rel="stylesheet" href="../css/navbar.css" />
+<link rel="stylesheet" href="../css/footer.css" />
+<link rel="stylesheet" href="../css/services.css" />
+<link rel="stylesheet" href="../css/responsive.css" />
+</head>
+<body data-base-path=".." data-page="products">
+<div id="navbar-placeholder"></div>
+<main>
+<section class="page-hero">
+<div class="container page-hero-content">
+<div class="breadcrumb">
+<a href="../index.html">Home</a>
+<i class="fa-solid fa-chevron-right" style="font-size: 0.7rem;"></i>
+<span>Products &amp; Collections</span>
+</div>
+<h1>All Footwear Products &amp; Collections</h1>
+<p>
+Browse every STEPUP SHOES product category organized across Sports &amp; Performance, Everyday Wear, and Formal &amp; Occasion lines.
+</p>
+</div>
+</section>
+<section class="section" id="catalog-section">
+<div class="container">
+<div class="services-toolbar">
+<div class="services-toolbar-left">
+<button
+type="button"
+class="filter-toggle-btn"
+id="toggle-filters-btn"
+aria-expanded="false"
+aria-controls="products-filter-panel"
+>
+<i class="fa-solid fa-sliders"></i>
+<span>Filter</span>
+<span class="filter-active-badge" id="filter-active-badge" hidden>0</span>
+</button>
+<div class="filter-tabs" role="tablist" aria-label="Filter by collection pillar">
+<button type="button" class="filter-tab active" data-group="all">All Products</button>
+<button type="button" class="filter-tab" data-group="Sports & Performance">Sports &amp; Performance</button>
+<button type="button" class="filter-tab" data-group="Everyday Wear">Everyday Wear</button>
+<button type="button" class="filter-tab" data-group="Formal & Occasion">Formal &amp; Occasion</button>
+</div>
+</div>
+<div class="services-search-wrap">
+<i class="fa-solid fa-magnifying-glass"></i>
+<input
+type="search"
+id="services-search-input"
+class="services-search-input"
+placeholder="Search products or categories..."
+aria-label="Search products"
+/>
+</div>
+</div>
+<div class="category-subpills" id="category-subpills">
+</div>
+<div class="services-results-meta">
+<span id="services-results-count">Loading footwear products...</span>
+<a href="contact.html" class="inline-link">
+<i class="fa-brands fa-whatsapp"></i> Need sizing help? Contact Us
+</a>
+</div>
+<div class="catalog-layout" id="catalog-layout">
+<div class="filter-drawer-backdrop" id="filter-drawer-backdrop" hidden></div>
+<aside class="products-filter-sidebar" id="products-filter-panel" aria-label="Product filters" hidden>
+<div class="filter-sidebar-header">
+<h3><i class="fa-solid fa-sliders"></i> Filters</h3>
+<div class="filter-header-actions">
+<button type="button" class="filter-reset-link" id="clear-filters-btn" hidden>
+Clear All
+</button>
+<button
+type="button"
+class="filter-close-btn"
+id="close-filter-sidebar-btn"
+aria-label="Close filters"
+>
+<i class="fa-solid fa-xmark"></i>
+</button>
+</div>
+</div>
+<div class="filter-sidebar-group">
+<h4>Price Range</h4>
+<div class="filter-option-column" id="filter-price-list">
+<button type="button" class="filter-col-option active" data-price="all">All Prices</button>
+<button type="button" class="filter-col-option" data-price="under-2500">Under ₹2,500</button>
+<button type="button" class="filter-col-option" data-price="2500-3500">₹2,500 – ₹3,500</button>
+<button type="button" class="filter-col-option" data-price="above-3500">Above ₹3,500</button>
+</div>
+</div>
+<div class="filter-sidebar-group">
+<h4>UK Size</h4>
+<div class="filter-size-grid" id="filter-size-list">
+<button type="button" class="filter-size-chip active" data-size="all">All</button>
+<button type="button" class="filter-size-chip" data-size="UK 6">UK 6</button>
+<button type="button" class="filter-size-chip" data-size="UK 7">UK 7</button>
+<button type="button" class="filter-size-chip" data-size="UK 8">UK 8</button>
+<button type="button" class="filter-size-chip" data-size="UK 9">UK 9</button>
+<button type="button" class="filter-size-chip" data-size="UK 10">UK 10</button>
+<button type="button" class="filter-size-chip" data-size="UK 11">UK 11</button>
+</div>
+</div>
+<div class="filter-sidebar-group">
+<h4>Sort By</h4>
+<div class="filter-option-column" id="filter-sort-list">
+<button type="button" class="filter-col-option active" data-sort="featured">Featured</button>
+<button type="button" class="filter-col-option" data-sort="price-asc">Price: Low to High</button>
+<button type="button" class="filter-col-option" data-sort="price-desc">Price: High to Low</button>
+<button type="button" class="filter-col-option" data-sort="name-asc">Name: A – Z</button>
+</div>
+</div>
+<div class="filter-sidebar-footer">
+<button type="button" class="btn btn-primary" id="apply-filters-btn" style="width: 100%;">
+Show All Styles
+</button>
+</div>
+</aside>
+<div class="products-grid-3" id="services-products-grid">
+</div>
+</div>
+</div>
+</section>
+</main>
+<div id="footer-placeholder"></div>
+<script src="../js/config.js"></script>
+<script src="../js/main.js"></script>
+<script src="../js/navbar.js"></script>
+<script src="../js/services.js"></script>
+</body>
+</html>

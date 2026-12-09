@@ -1,0 +1,373 @@
+/* ==========================================================================
+   STEPUP SHOES - Sticky Navigation Bar & 3-Column Services Mega Dropdown
+   ========================================================================== */
+
+.site-header {
+  position: sticky;
+  top: 0;
+  z-index: 1200;
+  background-color: rgba(13, 13, 16, 0.96);
+  backdrop-filter: blur(14px);
+  border-bottom: 1px solid rgba(255, 255, 255, 0.08);
+  height: var(--nav-height);
+  transition: box-shadow var(--transition), background-color var(--transition);
+}
+
+.site-header.scrolled {
+  background-color: rgba(11, 11, 14, 0.99);
+  box-shadow: 0 12px 32px rgba(0, 0, 0, 0.35);
+}
+
+.navbar {
+  height: 100%;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 18px;
+}
+
+.navbar > nav {
+  margin-left: auto;
+}
+
+/* Brand Logo (Left) */
+.brand-logo {
+  display: inline-flex;
+  align-items: center;
+  gap: 12px;
+  flex-shrink: 0;
+}
+
+.brand-logo img {
+  width: 42px;
+  height: 42px;
+  border-radius: 10px;
+  object-fit: cover;
+  border: 1px solid rgba(255, 90, 31, 0.45);
+}
+
+.brand-wordmark {
+  font-family: var(--font-display);
+  font-size: 1.24rem;
+  font-weight: 800;
+  letter-spacing: 0.04em;
+  color: var(--text-inverse);
+  display: flex;
+  align-items: center;
+  gap: 4px;
+}
+
+.brand-wordmark span {
+  color: var(--accent);
+}
+
+/* Navigation Links (Right) */
+.nav-menu {
+  display: flex;
+  align-items: center;
+  gap: 6px;
+}
+
+.nav-item {
+  position: relative;
+}
+
+.nav-link {
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  padding: 10px 14px;
+  border-radius: var(--radius-pill);
+  font-family: var(--font-display);
+  font-size: 0.92rem;
+  font-weight: 600;
+  color: #e4e4ec;
+  transition: color var(--transition), background-color var(--transition);
+  cursor: pointer;
+  background: transparent;
+  border: none;
+}
+
+.nav-link:hover,
+.nav-link.active {
+  color: var(--text-inverse);
+  background-color: rgba(255, 255, 255, 0.08);
+}
+
+.nav-link.active {
+  color: var(--accent);
+}
+
+.nav-link .fa-chevron-down {
+  font-size: 0.72rem;
+  transition: transform var(--transition);
+}
+
+.nav-item.dropdown-open > .nav-link .fa-chevron-down {
+  transform: rotate(180deg);
+}
+
+/* Login / Admin Highlight Pills */
+.nav-link-auth {
+  border: 1px solid rgba(255, 255, 255, 0.16);
+  margin-left: 4px;
+}
+
+.nav-link-auth:hover,
+.nav-link-auth.active {
+  border-color: var(--accent);
+  background-color: rgba(255, 90, 31, 0.14);
+}
+
+.nav-link-admin {
+  background-color: var(--accent);
+  color: var(--text-inverse) !important;
+  margin-left: 4px;
+}
+
+.nav-login-drawer {
+  display: none;
+}
+
+.nav-login-desktop {
+  height: 40px;
+  padding: 0 16px;
+  margin-left: 0;
+}
+
+.nav-link-admin:hover,
+.nav-link-admin.active {
+  background-color: var(--accent-hover) !important;
+  color: var(--text-inverse) !important;
+}
+
+.login-status-dot {
+  width: 8px;
+  height: 8px;
+  border-radius: 50%;
+  background: #22c55e;
+  box-shadow: 0 0 0 2px rgba(255, 255, 255, 0.7);
+  display: inline-block;
+}
+
+#services-nav-item {
+  position: static;
+}
+
+/* ==========================================================================
+   FULL-WIDTH PRODUCTS MEGA DROPDOWN (3x2 GRID + ALL PRODUCTS BANNER)
+   ========================================================================== */
+.mega-dropdown {
+  position: absolute;
+  top: 100%;
+  left: 0;
+  right: 0;
+  width: 100%;
+  max-height: calc(100vh - var(--nav-height) - 16px);
+  overflow-y: auto;
+  background: #ffffff;
+  color: var(--text-primary);
+  border-top: 1px solid var(--border-light);
+  border-bottom: 1px solid var(--border-light);
+  border-radius: 0 0 18px 18px;
+  box-shadow: 0 24px 56px rgba(10, 10, 16, 0.16);
+  opacity: 0;
+  visibility: hidden;
+  pointer-events: none;
+  transform: translateY(-6px);
+  transition: opacity 0.22s ease, transform 0.22s ease, visibility 0.22s ease;
+  z-index: 1150;
+}
+
+.nav-item.dropdown-open .mega-dropdown {
+  opacity: 1;
+  visibility: visible;
+  pointer-events: auto;
+  transform: translateY(0);
+}
+
+.mega-dropdown-inner {
+  max-width: 1320px;
+  margin: 0 auto;
+  padding: 26px 28px 24px;
+}
+
+.mega-categories-grid {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 16px 32px;
+}
+
+.mega-category-item {
+  display: flex;
+  align-items: center;
+  gap: 14px;
+  padding: 10px 12px;
+  border-radius: 12px;
+  transition: background-color var(--transition), transform var(--transition);
+}
+
+.mega-category-item:hover {
+  background-color: var(--bg-surface);
+}
+
+.mega-category-thumb {
+  width: 64px;
+  height: 52px;
+  border-radius: 9px;
+  overflow: hidden;
+  background: var(--bg-surface);
+  border: 1px solid rgba(17, 17, 22, 0.08);
+  flex-shrink: 0;
+}
+
+.mega-category-thumb img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  transition: transform 0.28s ease;
+}
+
+.mega-category-item:hover .mega-category-thumb img {
+  transform: scale(1.06);
+}
+
+.mega-category-info {
+  min-width: 0;
+}
+
+.mega-category-info h5 {
+  font-family: var(--font-display);
+  font-size: 0.96rem;
+  font-weight: 700;
+  line-height: 1.25;
+  margin-bottom: 3px;
+  color: var(--text-primary);
+  transition: color var(--transition);
+}
+
+.mega-category-item:hover .mega-category-info h5 {
+  color: var(--accent);
+}
+
+.mega-category-info p {
+  font-size: 0.82rem;
+  color: var(--text-secondary);
+  line-height: 1.38;
+  margin: 0;
+}
+
+.mega-all-products-banner {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  text-align: center;
+  margin-top: 20px;
+  padding: 16px 24px;
+  background: #f7f5f2;
+  border: 1px solid #e6e2dc;
+  border-radius: 10px;
+  transition: background-color var(--transition), border-color var(--transition);
+}
+
+.mega-all-products-banner:hover {
+  background: rgba(255, 90, 31, 0.06);
+  border-color: rgba(255, 90, 31, 0.45);
+}
+
+.mega-all-products-banner strong {
+  font-family: var(--font-display);
+  font-size: 0.96rem;
+  font-weight: 700;
+  color: var(--text-primary);
+  margin-bottom: 3px;
+  transition: color var(--transition);
+}
+
+.mega-all-products-banner:hover strong {
+  color: var(--accent);
+}
+
+.mega-all-products-banner span {
+  font-size: 0.84rem;
+  color: var(--text-secondary);
+  line-height: 1.4;
+}
+
+/* Mobile Hamburger Toggle */
+.hamburger-btn {
+  display: none;
+  width: 42px;
+  height: 42px;
+  border-radius: 10px;
+  border: 1px solid rgba(255, 255, 255, 0.16);
+  background: rgba(255, 255, 255, 0.06);
+  color: var(--text-inverse);
+  font-size: 1.2rem;
+  cursor: pointer;
+  align-items: center;
+  justify-content: center;
+  transition: border-color var(--transition), background-color var(--transition);
+}
+
+.hamburger-btn:hover {
+  border-color: var(--accent);
+  background: rgba(255, 90, 31, 0.16);
+}
+
+/* Navbar Cart Button */
+.navbar-right-controls {
+  display: inline-flex;
+  align-items: center;
+  gap: 10px;
+  flex-shrink: 0;
+}
+
+.nav-cart-btn {
+  position: relative;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 7px;
+  height: 40px;
+  padding: 0 13px;
+  border-radius: var(--radius-pill);
+  border: 1px solid rgba(255, 255, 255, 0.18);
+  background: rgba(255, 255, 255, 0.06);
+  color: var(--text-inverse);
+  font-family: var(--font-display);
+  font-size: 0.86rem;
+  font-weight: 600;
+  cursor: pointer;
+  transition: border-color var(--transition), background-color var(--transition);
+}
+
+.nav-cart-btn:hover {
+  border-color: var(--accent);
+  background: rgba(255, 90, 31, 0.16);
+}
+
+.nav-cart-badge {
+  min-width: 20px;
+  height: 20px;
+  padding: 0 6px;
+  border-radius: var(--radius-pill);
+  background: var(--accent);
+  color: #ffffff;
+  font-size: 0.72rem;
+  font-weight: 800;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+}
+
+/* Mobile-only Navigation Elements (Hidden on Desktop) */
+.mobile-drawer-header,
+.mobile-icon-btn,
+.mobile-search-strip,
+.mobile-shop-sheet,
+.mobile-category-tabs,
+.mobile-bottom-nav {
+  display: none;
+}

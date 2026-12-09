@@ -1,0 +1,182 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>User Registration | STEPUP SHOES</title>
+    <meta
+      name="description"
+      content="Create a STEPUP SHOES frontend demo account stored in localStorage."
+    />
+    <link rel="icon" type="image/svg+xml" href="../assets/icons/favicon.svg" />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Outfit:wght@500;600;700;800&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap"
+      rel="stylesheet"
+    />
+    <link
+      rel="stylesheet"
+      href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css"
+    />
+    <link rel="stylesheet" href="../css/style.css" />
+    <link rel="stylesheet" href="../css/navbar.css" />
+    <link rel="stylesheet" href="../css/footer.css" />
+    <link rel="stylesheet" href="../css/forms.css" />
+    <link rel="stylesheet" href="../css/responsive.css" />
+  </head>
+  <body data-base-path=".." data-page="user-auth" data-auth-page="true">
+    <div id="navbar-placeholder"></div>
+
+    <main class="auth-section">
+      <div class="container">
+        <div class="auth-wrapper">
+          <aside class="auth-aside">
+            <div>
+              <span class="eyebrow">Join STEPUP SHOES</span>
+              <h2>Create Your Footwear Profile</h2>
+              <p>
+                Register your demo member account with JavaScript validation and instant localStorage persistence.
+              </p>
+              <ul class="auth-aside-list">
+                <li><i class="fa-solid fa-check"></i> Full Name, Email &amp; Mobile validation</li>
+                <li><i class="fa-solid fa-check"></i> Password strength &amp; confirmation check</li>
+                <li><i class="fa-solid fa-check"></i> Ready to sign in immediately</li>
+              </ul>
+            </div>
+
+            <div class="demo-credentials-box">
+              <strong><i class="fa-solid fa-triangle-exclamation"></i> Security Disclaimer:</strong>
+              <p style="margin-top: 6px; font-size: 0.82rem; color: var(--text-inverse-muted);">
+                <code>localStorage</code> is used strictly for static frontend demonstration. Do not enter real passwords. Production apps require backend hashing and HTTPS sessions.
+              </p>
+            </div>
+          </aside>
+
+          <div class="auth-card">
+            <div class="auth-card-header">
+              <h1>User Registration</h1>
+              <p>Complete all fields below to register a demo user account.</p>
+            </div>
+
+            <div class="demo-notice" style="margin-bottom: 20px;">
+              <i class="fa-solid fa-circle-info"></i>
+              <span>
+                <strong>Demo Only:</strong> Data is saved only in this browser's <code>localStorage</code> and is not production-secure authentication.
+              </span>
+            </div>
+
+            <form id="user-register-form" class="form-stack" novalidate>
+              <div class="form-group">
+                <label for="reg-name" class="form-label">
+                  Full Name <span class="req">*</span>
+                </label>
+                <div class="input-icon-wrap">
+                  <i class="fa-regular fa-id-card"></i>
+                  <input
+                    type="text"
+                    id="reg-name"
+                    class="form-control"
+                    placeholder="e.g. Priya Nair"
+                    required
+                  />
+                </div>
+                <span class="field-error" id="err-reg-name"></span>
+              </div>
+
+              <div class="form-row-2">
+                <div class="form-group">
+                  <label for="reg-email" class="form-label">
+                    Email <span class="req">*</span>
+                  </label>
+                  <div class="input-icon-wrap">
+                    <i class="fa-regular fa-envelope"></i>
+                    <input
+                      type="email"
+                      id="reg-email"
+                      class="form-control"
+                      placeholder="priya@example.com"
+                      required
+                    />
+                  </div>
+                  <span class="field-error" id="err-reg-email"></span>
+                </div>
+
+                <div class="form-group">
+                  <label for="reg-mobile" class="form-label">
+                    Mobile Number <span class="req">*</span>
+                  </label>
+                  <div class="input-icon-wrap">
+                    <i class="fa-solid fa-phone"></i>
+                    <input
+                      type="tel"
+                      id="reg-mobile"
+                      class="form-control"
+                      placeholder="9845098765"
+                      required
+                    />
+                  </div>
+                  <span class="field-error" id="err-reg-mobile"></span>
+                </div>
+              </div>
+
+              <div class="form-row-2">
+                <div class="form-group">
+                  <label for="reg-password" class="form-label">
+                    Password <span class="req">*</span>
+                  </label>
+                  <div class="input-icon-wrap">
+                    <i class="fa-solid fa-lock"></i>
+                    <input
+                      type="password"
+                      id="reg-password"
+                      class="form-control"
+                      placeholder="Min 6 characters"
+                      required
+                    />
+                  </div>
+                  <span class="field-error" id="err-reg-password"></span>
+                </div>
+
+                <div class="form-group">
+                  <label for="reg-confirm-password" class="form-label">
+                    Confirm Password <span class="req">*</span>
+                  </label>
+                  <div class="input-icon-wrap">
+                    <i class="fa-solid fa-shield-check"></i>
+                    <input
+                      type="password"
+                      id="reg-confirm-password"
+                      class="form-control"
+                      placeholder="Repeat password"
+                      required
+                    />
+                  </div>
+                  <span class="field-error" id="err-reg-confirm-password"></span>
+                </div>
+              </div>
+
+              <div id="register-feedback" class="form-feedback"></div>
+
+              <button type="submit" class="btn btn-primary" style="width: 100%;">
+                <i class="fa-solid fa-user-plus"></i> Create Demo Account
+              </button>
+            </form>
+
+            <div class="auth-footer-switch">
+              Already have a demo account?
+              <a href="user-login.html" class="inline-link">Back to User Login</a>
+            </div>
+          </div>
+        </div>
+      </div>
+    </main>
+
+    <div id="footer-placeholder"></div>
+
+    <script src="../js/config.js"></script>
+    <script src="../js/main.js"></script>
+    <script src="../js/navbar.js"></script>
+    <script src="../js/auth.js"></script>
+  </body>
+</html>

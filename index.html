@@ -1,0 +1,383 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>STEPUP SHOES | Step Into Your Style</title>
+    <meta
+      name="description"
+      content="STEPUP SHOES - Discover premium footwear designed for comfort, confidence and everyday performance."
+    />
+    <link rel="icon" type="image/svg+xml" href="assets/icons/favicon.svg" />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Outfit:wght@500;600;700;800&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap"
+      rel="stylesheet"
+    />
+    <link
+      rel="stylesheet"
+      href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css"
+    />
+    <link rel="stylesheet" href="css/style.css" />
+    <link rel="stylesheet" href="css/navbar.css" />
+    <link rel="stylesheet" href="css/footer.css" />
+    <link rel="stylesheet" href="css/services.css" />
+    <link rel="stylesheet" href="css/responsive.css" />
+  </head>
+  <body data-base-path="." data-page="home">
+    <!-- Shared Sticky Navbar -->
+    <div id="navbar-placeholder"></div>
+
+    <main>
+      <!-- Hero Section -->
+      <section class="hero" id="hero">
+        <div class="container hero-grid">
+          <div>
+            <div class="hero-badge">
+              <i class="fa-solid fa-bolt"></i> New Season Footwear Collection
+            </div>
+            <h1 class="hero-title">
+              STEP INTO
+              <span>YOUR STYLE</span>
+            </h1>
+            <p class="hero-desc">
+              Discover premium footwear designed for comfort, confidence and everyday performance.
+            </p>
+            <div class="hero-actions">
+              <a href="#featured-products" class="btn btn-primary">
+                <i class="fa-solid fa-bag-shopping"></i> Shop Now
+              </a>
+              <a href="pages/products.html" class="btn btn-outline-light">
+                Explore Collection <i class="fa-solid fa-arrow-right"></i>
+              </a>
+            </div>
+            <div class="hero-stats">
+              <div class="hero-stat">
+                <strong>9+</strong>
+                <span>Curated Shoe Categories</span>
+              </div>
+              <div class="hero-stat">
+                <strong>100%</strong>
+                <span>Ergonomic Comfort Fit</span>
+              </div>
+              <div class="hero-stat">
+                <strong>Direct</strong>
+                <span>WhatsApp Styling Support</span>
+              </div>
+            </div>
+          </div>
+
+          <div class="hero-visual">
+            <div class="hero-image-card">
+              <img
+                src="assets/images/hero-shoe.jpg"
+                alt="STEPUP SHOES flagship black, white, and orange performance sneaker"
+              />
+              <a href="pages/products.html?category=running-shoes#catalog-section" class="hero-floating-tag">
+                <div>
+                  <strong>AeroStride Nitro Flagship</strong>
+                  <span>Carbon-Foam Cushion &bull; Breathable Knit</span>
+                </div>
+                <i class="fa-solid fa-arrow-right" style="color: var(--accent);"></i>
+              </a>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- Brand Value Pillars -->
+      <section class="section-sm section-surface">
+        <div class="container">
+          <div class="pillars-grid">
+            <div class="pillar-card">
+              <div class="pillar-icon"><i class="fa-solid fa-feather-pointed"></i></div>
+              <h3>Featherlight Cushion</h3>
+              <p>Dual-density foam midsoles absorb impact across marathon miles and busy city streets.</p>
+            </div>
+            <div class="pillar-card">
+              <div class="pillar-icon"><i class="fa-solid fa-award"></i></div>
+              <h3>Artisanal Materials</h3>
+              <p>From breathable engineered mesh to hand-burnished full-grain leather uppers.</p>
+            </div>
+            <div class="pillar-card">
+              <div class="pillar-icon"><i class="fa-solid fa-grip-lines"></i></div>
+              <h3>All-Surface Traction</h3>
+              <p>Sculpted rubber outsoles deliver confident grip across court, gym, and pavement.</p>
+            </div>
+            <div class="pillar-card">
+              <div class="pillar-icon"><i class="fa-brands fa-whatsapp"></i></div>
+              <h3>Direct Concierge</h3>
+              <p>Instant size guidance and bulk enquiry support directly through WhatsApp chat.</p>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- Featured Shoe Products -->
+      <section class="section" id="featured-products">
+        <div class="container">
+          <div class="section-header" style="display: flex; flex-wrap: wrap; justify-content: space-between; align-items: flex-end; max-width: 100%; gap: 20px;">
+            <div>
+              <span class="eyebrow">Featured Footwear</span>
+              <h2 class="section-title">Signature Picks For Every Stride</h2>
+              <p class="section-subtitle">
+                Performance runners, street-ready sneakers, and handcrafted formal silhouettes.
+              </p>
+            </div>
+            <a href="pages/products.html" class="btn btn-dark">
+              View All Products <i class="fa-solid fa-arrow-right"></i>
+            </a>
+          </div>
+
+          <div class="products-grid-3" id="featured-products-grid">
+            <!-- Populated dynamically by js/main.js -->
+          </div>
+        </div>
+      </section>
+
+      <!-- Three-Column Category Showcase -->
+      <section class="section section-dark">
+        <div class="container">
+          <div class="section-header center">
+            <span class="eyebrow">Three Signature Pillars</span>
+            <h2 class="section-title">Crafted Across Every Occasion</h2>
+            <p class="section-subtitle">
+              Navigate directly into our Sports &amp; Performance, Everyday Wear, or Formal &amp; Occasion lines.
+            </p>
+          </div>
+
+          <div class="products-grid-3">
+            <div class="quality-card">
+              <i class="fa-solid fa-person-running"></i>
+              <h3>Sports &amp; Performance</h3>
+              <p style="margin-bottom: 18px;">
+                Sports Shoes, Running Shoes, and Training Shoes engineered for peak energy return and stability.
+              </p>
+              <a href="pages/products.html?category=sports-shoes#catalog-section" class="btn btn-primary btn-sm">
+                Explore Sports <i class="fa-solid fa-arrow-right"></i>
+              </a>
+            </div>
+
+            <div class="quality-card">
+              <i class="fa-solid fa-street-view"></i>
+              <h3>Everyday Wear</h3>
+              <p style="margin-bottom: 18px;">
+                Casual Shoes, Sneakers, and Walking Shoes pairing crisp street aesthetics with all-day comfort.
+              </p>
+              <a href="pages/products.html?category=sneakers#catalog-section" class="btn btn-primary btn-sm">
+                Explore Everyday <i class="fa-solid fa-arrow-right"></i>
+              </a>
+            </div>
+
+            <div class="quality-card">
+              <i class="fa-solid fa-user-tie"></i>
+              <h3>Formal &amp; Occasion</h3>
+              <p style="margin-bottom: 18px;">
+                Formal Shoes, Leather Shoes, and Party Wear Shoes tailored with timeless craftsmanship.
+              </p>
+              <a href="pages/products.html?category=formal-shoes#catalog-section" class="btn btn-primary btn-sm">
+                Explore Formal <i class="fa-solid fa-arrow-right"></i>
+              </a>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- Craftsmanship & Engineering Details -->
+      <section class="section" id="home-craftsmanship">
+        <div class="container about-split">
+          <div class="about-image-frame">
+            <img
+              src="assets/images/about-craft.jpg"
+              alt="STEPUP SHOES footwear design studio and cushioned sole engineering"
+              loading="lazy"
+            />
+            <div class="about-experience-badge">
+              <strong>10+</strong>
+              <span>Years of Craft</span>
+            </div>
+          </div>
+
+          <div>
+            <span class="eyebrow">Engineered From Sole Up</span>
+            <h2 class="section-title">Craftsmanship Built for Real-World Miles</h2>
+            <p class="home-detail-lead">
+              Every STEPUP SHOES pair starts with biomechanical foot mapping, pairing breathable knit or full-grain leather uppers with responsive cushioning that adapts to your stride from day one.
+            </p>
+            <ul class="home-spec-list">
+              <li>
+                <span class="home-spec-icon"><i class="fa-solid fa-layer-group"></i></span>
+                <div>
+                  <strong>Dual-Density Cushion Core</strong>
+                  <span>Shock-absorbing EVA &amp; nitrogen-foam stacks reduce heel impact on concrete and court surfaces.</span>
+                </div>
+              </li>
+              <li>
+                <span class="home-spec-icon"><i class="fa-solid fa-wind"></i></span>
+                <div>
+                  <strong>Breathable All-Day Linings</strong>
+                  <span>Moisture-wicking collars and perforated vamps keep feet cool through long commutes and workouts.</span>
+                </div>
+              </li>
+              <li>
+                <span class="home-spec-icon"><i class="fa-solid fa-ruler-combined"></i></span>
+                <div>
+                  <strong>True-to-Fit UK 6 – UK 11 Sizing</strong>
+                  <span>Contoured arch support and anatomical toe boxes designed for zero break-in discomfort.</span>
+                </div>
+              </li>
+            </ul>
+            <div class="home-detail-actions">
+              <a href="pages/about.html" class="btn btn-dark">
+                Read Our Story <i class="fa-solid fa-arrow-right"></i>
+              </a>
+              <a href="pages/products.html" class="btn btn-outline-dark">
+                Browse Full Catalog
+              </a>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- How It Works & Fit Assurance -->
+      <section class="section section-surface" id="home-steps">
+        <div class="container">
+          <div class="section-header center">
+            <span class="eyebrow">Seamless Experience</span>
+            <h2 class="section-title">Find Your Perfect Pair in 3 Steps</h2>
+            <p class="section-subtitle">
+              Explore our curated footwear lines, review detailed specs, and get instant sizing support whenever you need it.
+            </p>
+          </div>
+
+          <div class="home-steps-grid">
+            <article class="home-step-card">
+              <span class="home-step-num">01</span>
+              <h3>Explore 9 Shoe Categories</h3>
+              <p>
+                Filter across Sports, Running, Training, Casual, Sneakers, Walking, Formal, Leather, and Party Wear styles.
+              </p>
+            </article>
+
+            <article class="home-step-card">
+              <span class="home-step-num">02</span>
+              <h3>Check Specs &amp; UK Sizes</h3>
+              <p>
+                Inspect full material details, colorways, and available UK 6 to UK 11 sizes inside the Products catalog.
+              </p>
+            </article>
+
+            <article class="home-step-card">
+              <span class="home-step-num">03</span>
+              <h3>Save to Cart or Chat Live</h3>
+              <p>
+                Add pairs to your cart or message our team directly on WhatsApp (8760114592) for sizing advice &amp; bulk enquiries.
+              </p>
+            </article>
+          </div>
+        </div>
+      </section>
+
+      <!-- Customer Stories & Reviews -->
+      <section class="section" id="home-reviews">
+        <div class="container">
+          <div class="section-header center">
+            <span class="eyebrow">Trusted By Movers</span>
+            <h2 class="section-title">What Wearers Say About STEPUP</h2>
+            <p class="section-subtitle">
+              Real feedback from runners, commuters, and professionals wearing STEPUP SHOES every day.
+            </p>
+          </div>
+
+          <div class="products-grid-3">
+            <article class="review-card">
+              <div class="review-stars" aria-label="5 out of 5 stars">
+                <i class="fa-solid fa-star"></i>
+                <i class="fa-solid fa-star"></i>
+                <i class="fa-solid fa-star"></i>
+                <i class="fa-solid fa-star"></i>
+                <i class="fa-solid fa-star"></i>
+              </div>
+              <p class="review-quote">
+                &ldquo;The AeroStride Nitro feels featherlight even after 10 km road runs. Zero heel soreness and breathable all the way through.&rdquo;
+              </p>
+              <div class="review-author">
+                <strong>Arjun Nair</strong>
+                <span>Running Shoes &bull; Mumbai</span>
+              </div>
+            </article>
+
+            <article class="review-card">
+              <div class="review-stars" aria-label="5 out of 5 stars">
+                <i class="fa-solid fa-star"></i>
+                <i class="fa-solid fa-star"></i>
+                <i class="fa-solid fa-star"></i>
+                <i class="fa-solid fa-star"></i>
+                <i class="fa-solid fa-star"></i>
+              </div>
+              <p class="review-quote">
+                &ldquo;Urban Pulse 88 pairs effortlessly with both office casuals and weekend denim. The leather finish still looks crisp months later.&rdquo;
+              </p>
+              <div class="review-author">
+                <strong>Karthik Raj</strong>
+                <span>Sneakers &bull; Chennai</span>
+              </div>
+            </article>
+
+            <article class="review-card">
+              <div class="review-stars" aria-label="5 out of 5 stars">
+                <i class="fa-solid fa-star"></i>
+                <i class="fa-solid fa-star"></i>
+                <i class="fa-solid fa-star"></i>
+                <i class="fa-solid fa-star"></i>
+                <i class="fa-solid fa-star"></i>
+              </div>
+              <p class="review-quote">
+                &ldquo;Sovereign Oxford gave me formal polish with cushioned comfort I never expected in dress shoes. WhatsApp sizing help was spot-on.&rdquo;
+              </p>
+              <div class="review-author">
+                <strong>Rohan Deshmukh</strong>
+                <span>Formal Shoes &bull; Pune</span>
+              </div>
+            </article>
+          </div>
+        </div>
+      </section>
+
+      <!-- Store Studio & Direct Contact Banner -->
+      <section class="section-sm section-surface" id="home-cta">
+        <div class="container">
+          <div class="home-cta-banner">
+            <div>
+              <span class="eyebrow">Visit Or Reach Us</span>
+              <h2>Need Help Choosing Your Next Pair?</h2>
+              <p>
+                Visit our studio at 42 Stride Avenue, Footwear Design District, Mumbai 400001 or reach our styling desk directly for UK sizing guidance and custom orders.
+              </p>
+              <div class="home-cta-meta">
+                <span><i class="fa-solid fa-phone"></i> 8760114592</span>
+                <span><i class="fa-solid fa-envelope"></i> jabakingson17@gmail.com</span>
+              </div>
+            </div>
+            <div class="home-cta-actions">
+              <a href="pages/products.html" class="btn btn-primary">
+                <i class="fa-solid fa-shoe-prints"></i> Explore All Products
+              </a>
+              <a href="pages/contact.html" class="btn btn-outline-light">
+                <i class="fa-brands fa-whatsapp"></i> Contact Us
+              </a>
+            </div>
+          </div>
+        </div>
+      </section>
+    </main>
+
+    <!-- Shared Footer -->
+    <div id="footer-placeholder"></div>
+
+    <script src="js/config.js"></script>
+    <script src="js/main.js"></script>
+    <script src="js/navbar.js"></script>
+  </body>
+</html>

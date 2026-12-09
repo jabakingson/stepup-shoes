@@ -1,0 +1,14 @@
+
+> shoe-workspace@1.0.0 dev
+> npm --prefix stepup-shoes run dev
+
+
+> stepup-shoes@1.0.0 dev
+> node dev-server.mjs
+
+
+  STEPUP SHOES dev server running at:
+
+  > Local:   http://localhost:3000/
+  > Root:    D:\ai_course\shoe\stepup-shoes
+
